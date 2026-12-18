@@ -8,6 +8,8 @@
   "scripts": {
     "dev": "astro dev",
     "build": "astro build",
+    "build:staging": "PUBLIC_SITE_ENV=staging astro build",
+    "build:prod": "PUBLIC_SITE_ENV=production astro build",
     "preview": "astro preview",
     "astro": "astro"
   },

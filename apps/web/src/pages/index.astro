@@ -1,16 +1,124 @@
 ---
+import Base from '../layouts/Base.astro';
 ---
+<Base>
+  <main id="top">
+  <div class="wrap hero">
+    <div>
+      <h1>Pour un Maroc sans enfants abandonnés</h1>
+      <p>L’Association Marocaine de l’Orphelin accompagne les orphelins et les enfants abandonnés dans leur scolarité, leur santé et leur insertion professionnelle, et se bat contre les tabous qui les excluent.</p>
+      <div class="cta">
+        <a class="btn" href="#contact">Nous soutenir</a>
+        <a class="btn alt" href="#actions">Découvrir nos actions</a>
+      </div>
+    </div>
+    <div class="stripes" aria-hidden="true"><i></i><i></i><i></i><i></i><i><b>AMO</b></i></div>
+  </div>
 
-<html lang="en">
-	<head>
-		<meta charset="utf-8" />
-		<link rel="icon" type="image/svg+xml" href="/favicon.svg" />
-		<link rel="icon" href="/favicon.ico" />
-		<meta name="viewport" content="width=device-width" />
-		<meta name="generator" content={Astro.generator} />
-		<title>Astro</title>
-	</head>
-	<body>
-		<h1>Astro</h1>
-	</body>
-</html>
+  <section id="qui">
+    <div class="wrap">
+      <h2>Qui sommes-nous ?</h2>
+      <p>L’AMO est une association à but non lucratif créée en 2017 par Yassine Rafyâ Benchekroun, avec des jeunes issus d’établissements de protection sociale (orphelinats). Son objectif : répondre aux besoins de l’orphelin et de l’enfant abandonné au Maroc.</p>
+      <div class="two missions">
+        <div class="m">
+          <h3>Accompagner</h3>
+          <p>Suivre les enfants orphelins tout au long de leur scolarité et de leur formation, pour augmenter leurs chances de réussite. L’association signe des conventions avec des partenaires pour proposer des formations, des stages et des opportunités d’embauche.</p>
+        </div>
+        <div class="m">
+          <h3>Briser les tabous</h3>
+          <p>Combattre les préjugés qui freinent le parcours scolaire et universitaire des orphelins et exposent les enfants abandonnés à l’exclusion. L’AMO organise des séminaires de sensibilisation et le Forum National de l’Orphelin.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="vision">
+    <div class="wrap">
+      <h2>Notre vision</h2>
+      <div class="two">
+        <div class="defi">
+          <h3>Le défi aujourd’hui</h3>
+          <p><b>Stigmatisation et exclusion</b>Les enfants abandonnés et les enfants nés hors mariage subissent discrimination sociale et tabous persistants.</p>
+          <p><b>Institutionnalisation sans durée définie</b>Des années en orphelinat freinent le développement psycho-affectif et l’intégration naturelle.</p>
+          <p><b>Obstacles juridiques</b>Le cadre légal de la Kafala ne garantit pas toujours une filiation pleine et sécurisante.</p>
+        </div>
+        <div class="ambition">
+          <h3>Notre ambition pour demain</h3>
+          <p><b>Une famille aimante pour tous</b>Garantir à chaque enfant de grandir dans une famille sécurisante plutôt qu’en institution.</p>
+          <p><b>Un orphelinat transitoire</b>Faire des établissements de protection sociale des solutions provisoires d’urgence, vers une désinstitutionnalisation progressive.</p>
+          <p><b>L’intérêt supérieur de l’enfant</b>Un cadre juridique rénové qui favorise la filiation et l’adoption plénière comme solutions durables.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="actions">
+    <div class="wrap">
+      <h2>Nos actions</h2>
+      <div class="two">
+        <div class="axe a1">
+          <h3>Accompagnement direct</h3>
+          <ul>
+            <li><b>Scolarité et insertion :</b> soutien scolaire, orientation, formation professionnelle, stages et premiers emplois.</li>
+            <li><b>Suivi médical :</b> accès aux soins et consultations (pédiatrie, ophtalmologie, dentaire, psychologie) via un réseau de médecins partenaires.</li>
+            <li><b>Appui administratif et juridique :</b> état civil, accès aux aides sociales, protection juridique.</li>
+          </ul>
+        </div>
+        <div class="axe a2">
+          <h3>Prévention et plaidoyer</h3>
+          <ul>
+            <li><b>Sensibilisation :</b> lutte contre les tabous, prévention des abandons et des grossesses non planifiées.</li>
+            <li><b>Cadre juridique :</b> encouragement des familles d’accueil et réforme de la Kafala vers une protection parentale pleine.</li>
+            <li><b>Forum National de l’Orphelin :</b> un débat annuel réunissant experts et institutions pour faire évoluer les politiques.</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="agenda">
+    <div class="wrap">
+      <h2>Nos rendez-vous de l’année</h2>
+      <ol class="tl">
+        <li style="--c:var(--yellow)"><strong>Rentrée scolaire</strong><span>Septembre – Octobre</span><p>Inscriptions, cartables, fournitures, soutien scolaire et orientation.</p></li>
+        <li style="--c:var(--blue)"><strong>Forum National</strong><span>Février</span><p>Le rendez-vous de référence sur les enjeux de l’orphelin et de l’enfant abandonné.</p></li>
+        <li style="--c:var(--green)"><strong>Solidarité</strong><span>Ramadan</span><p>Denrées alimentaires pour les orphelinats et les familles, vêtements de l’Aïd.</p></li>
+        <li style="--c:var(--purple)"><strong>Réussite et insertion</strong><span>Juin</span><p>Fête de la Réussite, stages, forums métiers et job days.</p></li>
+        <li style="--c:var(--orange)"><strong>Loisirs éducatifs</strong><span>Juillet – Août</span><p>Kermesse nationale et colonies de vacances.</p></li>
+      </ol>
+    </div>
+  </section>
+
+  <section id="contact">
+    <div class="wrap">
+      <h2>Co-construisons votre partenariat</h2>
+      <div class="contact">
+        <div class="infos">
+          <p>Entreprise, association, particulier : écrivez-nous pour devenir partenaire, proposer un stage, une formation ou un soutien.</p>
+          <p><b>Email :</b> <a href="mailto:contact@orphemaroc.com">contact@orphemaroc.com</a></p>
+          <p><b>Téléphone :</b> <a href="tel:+212607896939">+212 607-896939</a></p>
+        </div>
+        <form id="f">
+          <div><label for="n">Votre nom</label><input id="n" required></div>
+          <div><label for="e">Votre email</label><input id="e" type="email" required></div>
+          <div><label for="m">Votre message</label><textarea id="m" rows="4" required></textarea></div>
+          <button class="btn" type="submit">Envoyer par email</button>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+</Base>
+
+<script>
+  const form = document.getElementById('f') as HTMLFormElement | null;
+  form?.addEventListener('submit', (ev) => {
+    ev.preventDefault();
+    const val = (id: string) => (document.getElementById(id) as HTMLInputElement).value;
+    const body = `${val('m')}\n\n${val('n')} (${val('e')})`;
+    window.location.href =
+      'mailto:contact@orphemaroc.com?subject=' +
+      encodeURIComponent('Contact depuis le site AMO') +
+      '&body=' + encodeURIComponent(body);
+  });
+</script>

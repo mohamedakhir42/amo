@@ -1,0 +1,76 @@
+---
+import '../styles/global.css';
+
+interface Props {
+  title?: string;
+  description?: string;
+}
+
+const {
+  title = 'AMO – Association Marocaine de l’Orphelin | Orphelins et enfants abandonnés au Maroc',
+  description = 'L’AMO accompagne les orphelins et les enfants abandonnés au Maroc dans leur scolarité, leur santé et leur insertion professionnelle, et lutte contre les tabous. Soutenez-nous.',
+} = Astro.props;
+
+// dev | staging | production (défini au build, voir .env.example)
+const env = import.meta.env.PUBLIC_SITE_ENV ?? 'dev';
+const indexable = env === 'production';
+const canonical = new URL(Astro.url.pathname, Astro.site).href;
+
+const jsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'NGO',
+  name: 'Association Marocaine de l’Orphelin (AMO)',
+  alternateName: 'AMO',
+  url: 'https://orphemaroc.com',
+  foundingDate: '2017',
+  email: 'contact@orphemaroc.com',
+  telephone: '+212607896939',
+  areaServed: 'MA',
+  description,
+};
+---
+<!DOCTYPE html>
+<html lang="fr">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonical} />
+    <meta name="robots" content={indexable ? 'index, follow' : 'noindex, nofollow'} />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="fr_MA" />
+    <meta property="og:site_name" content="AMO" />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta name="twitter:card" content="summary" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Open+Sans:wght@400;600&display=swap" rel="stylesheet" />
+    <script type="application/ld+json" set:html={JSON.stringify(jsonLd)} />
+  </head>
+  <body>
+    <header>
+  <div class="wrap">
+    <a class="logo" href="#top" aria-label="AMO, accueil">AMO</a>
+    <nav aria-label="Navigation principale">
+      <a href="#qui">Qui sommes-nous</a>
+      <a href="#vision">Vision</a>
+      <a href="#actions">Actions</a>
+      <a href="#agenda">Agenda</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+    <slot />
+    <div class="bar"></div>
+<footer>
+  <div class="wrap">
+    <span><b>AMO</b> – Association Marocaine de l’Orphelin</span>
+    <span>Pour un Maroc sans enfants abandonnés</span>
+  </div>
+</footer>
+  </body>
+</html>
