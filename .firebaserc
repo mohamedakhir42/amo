@@ -1,0 +1,10 @@
+cat > .firebaserc <<'EOF'
+{
+  "projects": {
+    "default": "amo-dev-518023",
+    "dev": "amo-dev-518023",
+    "staging": "amo-staging-518023",
+    "prod": "amo-prod-518023"
+  }
+}
+EOF
