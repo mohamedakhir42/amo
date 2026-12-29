@@ -1,0 +1,12 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import EngagementForm from "../components/EngagementForm";
+---
+<BaseLayout title="Assistance — AMO">
+  <section class="page-hero soft-grid"><div class="container-shell"><span class="eyebrow">Vous orienter</span><h1 class="display-title">Une question, un besoin,<br/><em>une première écoute.</em></h1><p>Vous souhaitez entrer en contact avec l’AMO au sujet d’une situation ou d’un besoin d’accompagnement ? Présentez-nous votre demande afin que l’équipe puisse vous orienter.</p></div></section>
+  <section class="section-space"><div class="container-shell assistance-layout"><div><span class="eyebrow">Avant de nous écrire</span><h2 class="display-title">Votre sécurité et votre confidentialité comptent.</h2><p class="muted">Ne transmettez pas de données médicales détaillées, de pièces d’identité, de dossiers judiciaires ou d’informations permettant d’identifier un enfant via ce formulaire. L’équipe vous indiquera, si nécessaire, un canal approprié.</p><div class="contact-card"><b>Contacter l’AMO</b><a href="mailto:contact@orphemaroc.com">contact@orphemaroc.com</a><a href="tel:+212607896939">+212 607 89 69 39</a></div></div><EngagementForm kind="assistance" /></div></section>
+</BaseLayout>
+<style>
+.page-hero{padding:120px 0;background:#f7faf9}.page-hero h1{font-size:clamp(3.3rem,7vw,6.2rem);margin:35px 0}.page-hero h1 em{font-style:normal;color:var(--amo-blue)}.page-hero p{max-width:650px;color:var(--amo-muted);line-height:1.8}.assistance-layout{display:grid;grid-template-columns:.7fr 1.3fr;gap:8%;align-items:start}.assistance-layout h2{font-size:clamp(2.4rem,4vw,3.8rem);margin:25px 0}.muted{color:var(--amo-muted);line-height:1.8;font-size:.9rem}.contact-card{display:grid;gap:12px;padding:22px;background:#eaf5f7;margin-top:30px;font-size:.85rem}.contact-card b{font:700 .7rem var(--font-body);letter-spacing:.12em;text-transform:uppercase;color:var(--amo-blue-deep)}.contact-card a{font-weight:700}
+@media(max-width:900px){.page-hero{padding:80px 0}.assistance-layout{grid-template-columns:1fr;gap:35px}}
+</style>

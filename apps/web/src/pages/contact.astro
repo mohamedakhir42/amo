@@ -1,0 +1,11 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+---
+<BaseLayout title="Contact — AMO">
+  <section class="page-hero soft-grid"><div class="container-shell"><span class="eyebrow">Nous contacter</span><h1 class="display-title">Construisons<br/><em>le dialogue.</em></h1><p>Pour toute question générale, demande d’information ou proposition, l’équipe de l’AMO est à votre écoute.</p></div></section>
+  <section class="section-space"><div class="container-shell contact-grid"><div><span class="eyebrow">Coordonnées</span><h2 class="display-title">Restons en contact.</h2></div><div class="contact-details"><a href="mailto:contact@orphemaroc.com"><small>E-MAIL</small>contact@orphemaroc.com ↗</a><a href="tel:+212607896939"><small>TÉLÉPHONE</small>+212 607 89 69 39 ↗</a><a href="/sengager"><small>PROJET / COLLABORATION</small>Proposer une initiative ↗</a></div></div></section>
+</BaseLayout>
+<style>
+.page-hero{padding:120px 0;background:#f7faf9}.page-hero h1{font-size:clamp(3.8rem,8vw,7rem);margin:35px 0}.page-hero h1 em{font-style:normal;color:var(--amo-blue)}.page-hero p{max-width:620px;color:var(--amo-muted);line-height:1.8}.contact-grid{display:grid;grid-template-columns:1fr 1fr;gap:10%}.contact-grid h2{font-size:clamp(2.5rem,5vw,4.5rem);margin-top:25px}.contact-details{display:grid}.contact-details a{padding:24px 0;border-bottom:1px solid var(--amo-line);font:600 1.3rem var(--font-display)}.contact-details small{display:block;color:var(--amo-blue-deep);font:800 .65rem var(--font-body);letter-spacing:.15em;margin-bottom:10px}
+@media(max-width:700px){.page-hero{padding:80px 0}.contact-grid{grid-template-columns:1fr;gap:30px}}
+</style>

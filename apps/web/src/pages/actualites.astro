@@ -1,0 +1,12 @@
+---
+import BaseLayout from "../layouts/BaseLayout.astro";
+import { news } from "../data/content";
+---
+<BaseLayout title="Actualités — AMO">
+  <section class="page-hero soft-grid"><div class="container-shell"><span class="eyebrow">Le journal de l’AMO</span><h1 class="display-title">Les histoires et les idées<br/><em>qui font avancer.</em></h1><p>Retrouvez les initiatives, les temps forts et les prises de parole de l’Association Marocaine de l’Orphelin.</p></div></section>
+  <section class="section-space"><div class="container-shell"><div class="editorial-note"><b>ESPACE ÉDITORIAL</b><span>Les contenus ci-dessous sont des exemples de rubriques et de sujets. Ils doivent être remplacés par des publications réelles, datées et validées par l’AMO.</span></div><div class="news-grid">{news.map((item,i)=><article class="news-card"><div class="news-image"><img src={item.image} alt="" loading="lazy"/><span>0{i+1}</span></div><small>{item.category} · {item.date}</small><h2>{item.title}</h2><p>{item.excerpt}</p></article>)}</div></div></section>
+</BaseLayout>
+<style>
+.page-hero{padding:120px 0;background:#f7faf9}.page-hero h1{font-size:clamp(3.5rem,7.5vw,6.7rem);margin:35px 0}.page-hero h1 em{font-style:normal;color:var(--amo-blue)}.page-hero p{max-width:620px;color:var(--amo-muted);line-height:1.8}.editorial-note{display:flex;gap:25px;padding:18px 20px;background:#fff7e6;border-left:3px solid var(--amo-orange);font-size:.78rem;line-height:1.6;color:#746344}.editorial-note b{white-space:nowrap;color:#a36b22;font-size:.67rem;letter-spacing:.1em}.news-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:25px;margin-top:45px}.news-image{height:240px;position:relative;overflow:hidden;background:#e6eeee}.news-image img{width:100%;height:100%;object-fit:cover}.news-image span{position:absolute;bottom:12px;left:15px;color:white;font-size:1.5rem;font-weight:800}.news-card small{display:block;margin-top:22px;color:var(--amo-blue-deep);text-transform:uppercase;letter-spacing:.1em;font-size:.65rem}.news-card h2{font:600 1.55rem/1.2 var(--font-display);letter-spacing:-.04em}.news-card p{color:var(--amo-muted);font-size:.88rem;line-height:1.75}
+@media(max-width:700px){.page-hero{padding:80px 0}.news-grid{grid-template-columns:1fr}.editorial-note{flex-direction:column;gap:8px}}
+</style>
